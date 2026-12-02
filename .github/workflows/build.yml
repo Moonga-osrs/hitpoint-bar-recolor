@@ -18,4 +18,4 @@ jobs:
         with:
           distribution: temurin
           java-version: '11'
-      - run: bash ./gradlew --no-daemon clean check assemble -PruneliteVersion=1.13.8 --console=plain
+      - run: bash ./gradlew --no-daemon clean check assemble -PruneliteVersion=1.13.9 --console=plain
