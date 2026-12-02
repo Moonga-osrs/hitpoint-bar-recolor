@@ -34,7 +34,7 @@ import net.runelite.client.ui.overlay.OverlayPosition;
 
 @PluginDescriptor(name = "Hitpoint bar recolor",
     description = "Recolor NPC health bars with custom colors.",
-    tags = {"npc", "health", "hitpoints", "colors", "moonga"}, enabledByDefault = false)
+    tags = {"npc", "health", "hitpoints", "colors", "moonga"})
 public class NpcHealthbarColorsPlugin extends Plugin implements RenderCallback {
     @Inject private Client client;
     @Inject private NpcHealthbarColorsConfig config;
